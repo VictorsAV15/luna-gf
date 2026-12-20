@@ -46,7 +46,7 @@ ollama pull qwen3:4b-instruct
 ### 2. Download this repository
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/luna-gf.git
+git clone https://github.com/VictorsAV15/luna-gf.git
 cd luna-gf
 ```
 
