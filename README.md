@@ -20,7 +20,7 @@ Luna is designed to be an expressive, affectionate, dramatic and conversational 
 |---|---|
 | Base model | `qwen3:4b-instruct` |
 | Framework | Ollama |
-| Configuration | Modelfile |
+| Configuration | `Modelfile-girlfriend` |
 | Temperature | 0.75 |
 | Top P | 0.85 |
 | Top K | 50 |
@@ -53,7 +53,7 @@ cd luna-gf
 ### 3. Build Luna
 
 ```bash
-ollama create luna-gf -f Modelfile
+ollama create luna-gf -f Modelfile-girlfriend
 ```
 
 ### 4. Start chatting
@@ -66,7 +66,7 @@ That's it! Luna should now be available locally through Ollama.
 
 ## ⚙️ Customization
 
-You can edit the `Modelfile` to change:
+You can edit `Modelfile-girlfriend` to change:
 
 - Personality and behavior.
 - Conversational style.
@@ -77,14 +77,14 @@ You can edit the `Modelfile` to change:
 After making changes, rebuild the model:
 
 ```bash
-ollama create luna-gf -f Modelfile
+ollama create luna-gf -f Modelfile-girlfriend
 ```
 
 ## 📁 Repository Structure
 
 ```text
 luna-gf/
-├── Modelfile
+├── Modelfile-girlfriend
 ├── README.md
 └── LICENSE
 ```
